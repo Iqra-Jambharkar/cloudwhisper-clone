@@ -1,0 +1,39 @@
+.phone-section {
+  position: relative;
+
+  height: 1000px;
+  margin-top: -230px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+
+  
+}
+
+.phone-img {
+  width: 340px;
+  height: 700px;
+  position: relative;
+  z-index: 2;
+}
+
+.wave {
+  position: absolute;
+  width: 2200px;
+  height: 350px;
+  opacity: 0.18;
+
+  animation: waveMove 8s linear infinite;
+}
+
+@keyframes waveMove {
+  from {
+    transform: translateX(-250px);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}

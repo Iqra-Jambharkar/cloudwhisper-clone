@@ -1,0 +1,117 @@
+.amplify {
+  margin: 120px 20px;
+
+  margin-top: -20px;
+
+  background: linear-gradient(
+    135deg,
+    #000000 0%,
+    #135caf 100%
+  );
+
+  border-radius: 40px;
+
+  padding: 100px 80px;
+  height: 600px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: relative;
+  overflow: hidden;
+}
+
+.amplify-left {
+  width: 55%;
+  position: relative;
+}
+
+.amplify-left p {
+  font-size: 2.5rem;
+  line-height: 1.5;
+
+  color: rgba(255,255,255,0.15);
+
+  max-width: 590px;
+}
+
+.audio-floating {
+  position: absolute;
+
+  width: 450px;
+
+  top: 80px;
+  left: 50px;
+}
+
+.amplify-left img {
+  border-radius: 35px;
+  border: 10px double white;
+}
+
+
+.amplify-right {
+  width: 35%;
+  color: white;
+
+  z-index: 3;
+
+  margin-top: -10px;
+}
+
+.amplify-tag {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.amplify-right h2 {
+  font-size: 2.2rem;
+  line-height: 1.1;
+
+  margin: 15px 0 20px;
+}
+
+.amplify-desc {
+  color: rgba(255, 255, 255, 0.85);
+
+  line-height: 1.7;
+
+  max-width: 360px;
+}
+
+.amplify-btn {
+  margin-top: 30px;
+
+  background: white;
+  color: black;
+
+  border: none;
+  border-radius: 16px;
+
+  padding: 18px 32px;
+
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.amplify::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(13, 2, 73, 0.55),
+    rgba(13, 26, 71, 0)
+  );
+
+  pointer-events: none;
+}
+
+.amplify-left,
+.amplify-right {
+  position: relative;
+  z-index: 2;
+}

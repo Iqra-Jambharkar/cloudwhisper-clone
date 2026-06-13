@@ -1,0 +1,36 @@
+.why-choose {
+  text-align: center;
+  padding: 140px 20px;
+  margin-top: -70px;
+}
+
+.subtitle {
+  color: #6558ff;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.why-choose h2 {
+  max-width: 700px;
+  margin: 0 auto;
+
+  font-size: 36px;
+  line-height: 1.1;
+}
+
+.why-choose button {
+  margin-top: 40px;
+
+  padding: 16px 27px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: black;
+  color: white;
+
+  font-size: 14px;
+  font-weight: 600;
+  width: 150px;
+}

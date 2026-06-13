@@ -1,0 +1,53 @@
+/* Navbar */
+
+.navbar {
+  height: 70px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 80px;
+
+  color: white;
+
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+
+  z-index: 10;
+  
+}
+
+.logo img {
+  display: block;
+  margin-left: -30px;
+  
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  font-weight: 600;
+  margin-left: 25rem;
+}
+
+.nav-links li {
+  color: white;
+  cursor: pointer;
+}
+
+.nav-btn {
+  padding: 12px 25px;
+  height: 50px;
+  border: none;
+  border-radius: 14px;
+  font-size: 17px;
+  background-color: #5f52ff;
+  color: white;
+
+  font-weight: 600;
+  cursor: pointer;
+}

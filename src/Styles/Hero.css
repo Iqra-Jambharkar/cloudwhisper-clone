@@ -1,0 +1,167 @@
+/* Hero Section */
+
+.hero {
+  min-height: 90vh;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 20px;
+
+  position: relative;
+
+  padding: 130px 80px 80px;
+
+   background:
+    radial-gradient(circle at 25% 80%,
+      #6558ff 0%,
+      rgba(101,88,255,0.6) 20%,
+      transparent 45%),
+
+    radial-gradient(circle at 50% 80%,
+      rgba(214,168,255,0.35) 10%,
+      transparent 35%),
+
+    radial-gradient(circle at 90% 30%,
+      rgba(255, 150, 215, 0.4) 20%,
+      transparent 45%),
+
+    #050505;
+
+  color: white;
+
+  margin: 20px;
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.hero-left {
+  width: 55%;
+  z-index: 2;
+  margin-top: -280px;
+}
+
+.hero-left h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  font-weight: 600;
+  max-width: 360px;
+}
+
+.hero-left span {
+  color: #7f73ff;
+}
+
+.hero-left p {
+  margin-top: 20px;
+
+  color: #d0d0d0;
+  font-size: 1rem;
+  line-height: 1.4;
+
+  max-width: 420px;
+}
+
+.hero-btn {
+  margin-top: 20px;
+
+  padding: 10px 20px;
+
+  border: none;
+  border-radius: 14px;
+
+  background-color: white;
+  color: black;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+  width: 140px;
+  height: 47px;
+  font-weight: 500;
+}
+
+.hero-right {
+  width: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-right img {
+  width: 464px;
+  height: 592px;
+  border-radius: 35px;
+}
+
+
+.bottom-card {
+  position: absolute;
+
+  left: 70px;
+  bottom: 90px;
+
+  width: 500px;
+  height: 90px;
+
+  padding: 20px 25px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(124, 92, 255, 0.35);
+
+  backdrop-filter: blur(10px);
+
+  border: 1px solid white;
+
+  border-radius: 24px;
+  
+}
+
+.bottom-card p {
+  width: 58%;
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.avatars {
+  display: flex;
+}
+
+.avatars img {
+  width: 55px;
+  height: 55px;
+
+  border-radius: 50%;
+
+  border: 2px solid white;
+
+  margin-left: -10px;
+}
+
+.audio-card {
+  position: absolute;
+
+  left: 52%;
+  bottom: 260px;
+
+  transform: translateX(-50%);
+
+  z-index: 20;
+}
+
+.audio-card img {
+  width: 430px;
+  display: block;
+
+  border-radius: 30px;
+
+  border: 8px double rgb(240, 239, 239);
+}
